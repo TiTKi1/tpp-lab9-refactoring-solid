@@ -1,0 +1,7 @@
+build/
+build-broken/
+out/
+.vs/
+*.obj
+*.pdb
+*.ilk
